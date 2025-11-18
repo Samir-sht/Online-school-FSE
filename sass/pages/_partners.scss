@@ -1,0 +1,26 @@
+.partners {
+  background-color: $clr_white_600;
+
+  &-row {
+    @include css-flexbox(flex-start, center);
+  }
+
+  &-title {
+    width: 40%;
+    @include typography($font_semibold, 32, 48);
+  }
+
+  &-images {
+    @include css-flexbox(flex-end, center);
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 60%;
+
+    div {
+      min-width: 195px;
+      img {
+        @include image;
+      }
+    }
+  }
+}

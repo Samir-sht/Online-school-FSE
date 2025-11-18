@@ -1,0 +1,30 @@
+.hero {
+  background-color: rgba(27, 120, 89, 0.1);
+  @include css-flexbox(center, center);
+
+  &-row {
+    @include css-flexbox(center, center);
+  }
+  &-left {
+    max-width: 554px;
+    margin-right: 154px;
+    span {
+      color: $primary_color;
+      &.badge {
+        display: inline-block;
+      }
+    }
+
+    h1 {
+      line-height: 62px;
+      margin-bottom: 16px;
+    }
+
+    p {
+      @include typography($font_regular, 16, 32);
+      font-family: "Inter", sans-serif;
+      color: #444;
+      margin-bottom: 46px;
+    }
+  }
+}

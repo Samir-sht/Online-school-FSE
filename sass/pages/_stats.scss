@@ -1,0 +1,52 @@
+.stats {
+  &-row {
+    @include css-flexbox(flex-start, center);
+    column-gap: 60px;
+    padding: 45px;
+    background-color: $clr_white_400;
+    border-radius: 16px;
+  }
+
+  &-image {
+    max-width: 491px;
+  }
+
+  &-desc {
+    width: 50%;
+
+    h2 {
+      color: $clr_black_2;
+      @include typography($font_semibold, inherit, 48);
+      margin-bottom: 16px;
+    }
+
+    p {
+      font-family: $inter;
+      @include typography($font_regular, 16, 32);
+      margin-bottom: 26px;
+    }
+  }
+
+  &-boxes {
+    @include css-flexbox(flex-start, center);
+    column-gap: 24px;
+
+    .stats-box {
+      background-color: $primary_color;
+      color: $clr_white;
+      border-radius: 16px;
+      padding: 16px;
+      min-width: 170px;
+      text-align: center;
+
+      h3 {
+        @include typography($font_semibold, 30, 32);
+      }
+
+      span {
+        @include typography($font_bold, 16, 28);
+        font-family: $inter;
+      }
+    }
+  }
+}

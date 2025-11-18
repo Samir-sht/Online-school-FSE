@@ -1,0 +1,45 @@
+.features {
+  &-row {
+    @include css-flexbox(flex-start, center);
+    flex-wrap: wrap;
+    row-gap: 20px;
+
+    .col {
+      max-width: 400px;
+
+      &:nth-child(odd) {
+        .card {
+          background-color: $clr_white_500;
+        }
+      }
+
+      .card {
+        padding: 40px 50px;
+        transition: all 0.4s ease;
+        border-radius: 16px;
+
+        &:hover {
+          cursor: pointer;
+          background-color: rgba(119, 119, 119, 0.25);
+        }
+
+        img {
+          margin-bottom: 20px;
+        }
+
+        h2 {
+          margin-bottom: 10px;
+          color: $clr_card_text;
+          @include typography($font_semibold, inherit, 34);
+          text-transform: capitalize;
+        }
+
+        p {
+          font-family: $inter;
+          @include typography($font_regular, 16, 32);
+          color: $secondary_color;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+header {
+  position: relative;
+  width: 100%;
+  padding: 32px 0;
+
+  .container {
+    .nav {
+      @include css-flexbox(space-between, center);
+
+      .logo {
+        max-width: 235px;
+        min-height: 29px;
+      }
+      &_links {
+        @include css-flexbox(flex-end, center);
+
+        li {
+          margin-right: 33px;
+
+          &:last-child {
+            margin-right: 0;
+
+            a {
+              color: $clr_white;
+              text-transform: uppercase;
+              @include typography($font_semibold, 16, 18);
+            }
+          }
+
+          a {
+            @include typography($font_medium, 18, 20);
+            text-transform: capitalize;
+
+            &:hover {
+              color: $primary_color;
+            }
+
+            &.active {
+              color: $primary_color;
+              font-weight: $font_semibold;
+            }
+          }
+        }
+      }
+    }
+  }
+}
